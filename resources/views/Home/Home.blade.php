@@ -1,0 +1,3 @@
+@section('layouts.layouts')
+
+@endsection()
